@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172">
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .fade { animation: fade .6s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="839" height="171" rx="14" fill="#0b1020" stroke="#26304f"/><circle cx="40" cy="33" r="4" fill="#5eead4"/><text x="52" y="38" class="mono" font-size="13" letter-spacing="2" fill="#5eead4">ABOUT</text><text x="36" y="66" class="sans fade" style="animation-delay:0.10s" font-size="15" fill="#e6e9f2">Fullstack engineer with 10+ years of shipping production web applications, now focused on LLM</text><text x="36" y="88" class="sans fade" style="animation-delay:0.10s" font-size="15" fill="#e6e9f2">applications: AI agents in TypeScript with LangGraph, NestJS and PostgreSQL.</text><text x="36" y="120" class="sans fade" style="animation-delay:0.18s" font-size="15" fill="#e6e9f2">I treat an agent as a production component, not a demo: permissions enforced in code, versioned</text><text x="36" y="142" class="sans fade" style="animation-delay:0.18s" font-size="15" fill="#e6e9f2">prompts with rollback without a deploy, and evals that gate prompt and model changes.</text>
+</svg>

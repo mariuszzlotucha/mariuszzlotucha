@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="64" viewBox="0 0 272 64">
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .fade { animation: fade .6s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="271" height="63" rx="12" fill="#131b34" stroke="#26304f"/>
+<text x="20" y="28" class="sans" font-size="16" font-weight="600" fill="#e6e9f2">Repositories <tspan fill="#7c9cff">↗</tspan></text>
+<text x="20" y="48" class="mono" font-size="11.5" fill="#8b93ad">all public projects</text>
+</svg>

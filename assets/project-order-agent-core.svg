@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="196" viewBox="0 0 412 196">
+<style>
+  .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .fade { animation: fade .6s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="411" height="195" rx="12" fill="#131b34" stroke="#26304f"/>
+<rect x="0.5" y="0.5" width="411" height="4" rx="2" fill="#7c9cff"/>
+<text x="22" y="40" class="sans" font-size="19" font-weight="700" fill="#e6e9f2">order-agent-core <tspan fill="#7c9cff" font-size="15">↗</tspan></text>
+<text x="22" y="68" class="sans" font-size="13.5" fill="#8b93ad">LangGraph agent in a NestJS service answering</text><text x="22" y="87" class="sans" font-size="13.5" fill="#8b93ad">WhatsApp order-status questions. Read-only tools,</text><text x="22" y="106" class="sans" font-size="13.5" fill="#8b93ad">ownership checked in code, prompts versioned with</text><text x="22" y="125" class="sans" font-size="13.5" fill="#8b93ad">rollback.</text>
+<text x="22" y="156" class="mono" font-size="11.5" fill="#5eead4">LangGraph · Claude · NestJS · AWS</text>
+<text x="22" y="176" class="mono" font-size="11" fill="#8b93ad">TypeScript · updated Sep 2026</text>
+</svg>

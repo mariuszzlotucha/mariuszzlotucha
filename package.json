@@ -1,0 +1,12 @@
+{
+  "name": "mariuszzlotucha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub profile README: SVG cards built from profile.json and live GitHub stats",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:offline": "node scripts/build.js --offline"
+  }
+}
