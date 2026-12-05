@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-04T06:07:53.412Z",
+  "fetchedAt": "2026-12-05T14:31:07.260Z",
   "createdAt": "2015-10-20T17:06:40Z",
   "followers": 9,
-  "publicRepos": 23,
+  "publicRepos": 24,
   "stars": 1,
-  "prsMerged": 232,
+  "prsMerged": 237,
   "repos": {
     "css-grid": {
       "language": null,
@@ -51,10 +51,15 @@
       "stars": 0,
       "pushedAt": "2026-09-30T11:41:18Z"
     },
+    "langchain-agent-template": {
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-05T13:54:00Z"
+    },
     "mariuszzlotucha": {
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T05:18:44Z"
+      "pushedAt": "2026-12-04T06:07:54Z"
     },
     "mz-filter": {
       "language": "JavaScript",
@@ -1646,7 +1651,7 @@
       ],
       [
         "2026-11-20",
-        0
+        1
       ],
       [
         "2026-11-21",
@@ -1672,11 +1677,11 @@
       ],
       [
         "2026-11-26",
-        2
+        4
       ],
       [
         "2026-11-27",
-        0
+        13
       ],
       [
         "2026-11-28",
@@ -1702,11 +1707,15 @@
       ],
       [
         "2026-12-03",
-        0
+        34
       ],
       [
         "2026-12-04",
         0
+      ],
+      [
+        "2026-12-05",
+        35
       ]
     ]
   ]
