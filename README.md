@@ -9,7 +9,7 @@
 
 <img src="./assets/highlights.svg" alt="Highlights: 10+ years shipping production web apps; &lt; 20 min offer pricing, down from several hours; Best project 10xDevs 4.0 award, November 2026" width="100%">
 
-<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 237 PRs merged, 1181 contributions in the last year, 41 active days, longest streak 10 days" width="100%">
+<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 252 PRs merged, 1268 contributions in the last year, 41 active days, longest streak 10 days" width="100%">
 
 <a href="https://github.com/mariuszzlotucha/order-agent-core"><img src="./assets/project-order-agent-core.svg" alt="order-agent-core: LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback. (LangGraph · Claude · NestJS · AWS)" width="49%"></a> <a href="https://streakboard.app"><img src="./assets/project-streak-board.svg" alt="StreakBoard: Live habit tracker for friend groups with shared leaderboards. Supabase with row-level security; unit, e2e and mutation tests in CI. (Astro · React · Supabase · Playwright)" width="49%"></a>
 
