@@ -44,6 +44,12 @@
   ],
   "projects": [
     {
+      "repo": "langchain-agent-template",
+      "title": "langchain-agent-template",
+      "text": "Support agent with RAG (pgvector), human-in-the-loop refund approval and LangSmith evals that fail CI on a regression. NestJS API, SSE streaming, PII redaction.",
+      "tags": "LangGraph · LangSmith · NestJS · pgvector"
+    },
+    {
       "repo": "order-agent-core",
       "title": "order-agent-core",
       "text": "LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback.",
@@ -55,12 +61,6 @@
       "url": "https://streakboard.app",
       "text": "Live habit tracker for friend groups with shared leaderboards. Supabase with row-level security; unit, e2e and mutation tests in CI.",
       "tags": "Astro · React · Supabase · Playwright"
-    },
-    {
-      "repo": "landing-page-agent",
-      "title": "landing-page-agent",
-      "text": "Terminal agent that builds landing pages and edits the existing files on follow-up prompts instead of regenerating them. Uses an MCP server.",
-      "tags": "TypeScript · OpenRouter · MCP"
     },
     {
       "repo": "dcms",

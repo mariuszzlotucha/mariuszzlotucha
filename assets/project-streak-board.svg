@@ -12,5 +12,5 @@
 <text x="22" y="40" class="sans" font-size="19" font-weight="700" fill="#e6e9f2">StreakBoard <tspan fill="#7c9cff" font-size="15">↗</tspan></text>
 <text x="22" y="68" class="sans" font-size="13.5" fill="#8b93ad">Live habit tracker for friend groups with shared</text><text x="22" y="87" class="sans" font-size="13.5" fill="#8b93ad">leaderboards. Supabase with row-level security;</text><text x="22" y="106" class="sans" font-size="13.5" fill="#8b93ad">unit, e2e and mutation tests in CI.</text>
 <text x="22" y="156" class="mono" font-size="11.5" fill="#5eead4">Astro · React · Supabase · Playwright</text>
-<text x="22" y="176" class="mono" font-size="11" fill="#8b93ad">TypeScript · updated Nov 2026 · ★ 1</text>
+<text x="22" y="176" class="mono" font-size="11" fill="#8b93ad">TypeScript · updated Dec 2026 · ★ 1</text>
 </svg>

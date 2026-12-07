@@ -9,11 +9,11 @@
 
 <img src="./assets/highlights.svg" alt="Highlights: 10+ years shipping production web apps; &lt; 20 min offer pricing, down from several hours; Best project 10xDevs 4.0 award, November 2026" width="100%">
 
-<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 252 PRs merged, 1268 contributions in the last year, 41 active days, longest streak 10 days" width="100%">
+<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 271 PRs merged, 1364 contributions in the last year, 41 active days, longest streak 10 days" width="100%">
 
-<a href="https://github.com/mariuszzlotucha/order-agent-core"><img src="./assets/project-order-agent-core.svg" alt="order-agent-core: LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback. (LangGraph · Claude · NestJS · AWS)" width="49%"></a> <a href="https://streakboard.app"><img src="./assets/project-streak-board.svg" alt="StreakBoard: Live habit tracker for friend groups with shared leaderboards. Supabase with row-level security; unit, e2e and mutation tests in CI. (Astro · React · Supabase · Playwright)" width="49%"></a>
+<a href="https://github.com/mariuszzlotucha/langchain-agent-template"><img src="./assets/project-langchain-agent-template.svg" alt="langchain-agent-template: Support agent with RAG (pgvector), human-in-the-loop refund approval and LangSmith evals that fail CI on a regression. NestJS API, SSE streaming, PII redaction. (LangGraph · LangSmith · NestJS · pgvector)" width="49%"></a> <a href="https://github.com/mariuszzlotucha/order-agent-core"><img src="./assets/project-order-agent-core.svg" alt="order-agent-core: LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback. (LangGraph · Claude · NestJS · AWS)" width="49%"></a>
 
-<a href="https://github.com/mariuszzlotucha/landing-page-agent"><img src="./assets/project-landing-page-agent.svg" alt="landing-page-agent: Terminal agent that builds landing pages and edits the existing files on follow-up prompts instead of regenerating them. Uses an MCP server. (TypeScript · OpenRouter · MCP)" width="49%"></a> <a href="https://github.com/mariuszzlotucha/dcms"><img src="./assets/project-dcms.svg" alt="dcms: Micro-SaaS for e-signed contracts. NestJS API and React app share Zod contracts, so API changes break the build, not production. (NestJS · React · PostgreSQL · Zod)" width="49%"></a>
+<a href="https://streakboard.app"><img src="./assets/project-streak-board.svg" alt="StreakBoard: Live habit tracker for friend groups with shared leaderboards. Supabase with row-level security; unit, e2e and mutation tests in CI. (Astro · React · Supabase · Playwright)" width="49%"></a> <a href="https://github.com/mariuszzlotucha/dcms"><img src="./assets/project-dcms.svg" alt="dcms: Micro-SaaS for e-signed contracts. NestJS API and React app share Zod contracts, so API changes break the build, not production. (NestJS · React · PostgreSQL · Zod)" width="49%"></a>
 
 <img src="./assets/stack.svg" alt="Stack: AI: LangGraph, LangChain.js, tool calling, MCP, Anthropic Claude, OpenRouter, evals, LLM-as-judge; Backend: TypeScript, Node.js, NestJS, TypeORM, Java, Spring Boot, REST API design; Data: PostgreSQL, Supabase (row-level security), AWS Secrets Manager; Frontend: React, Next.js, Astro, TanStack Query, Zustand, MobX, Tailwind CSS; Quality: Vitest, Jest, Playwright, Stryker (mutation testing), OWASP; Delivery: GitHub Actions, Docker, Cloudflare Workers, Claude Code" width="100%">
 
@@ -34,9 +34,9 @@ I treat an agent as a production component, not a demo: permissions enforced in 
 
 **Projects**
 
+- [langchain-agent-template](https://github.com/mariuszzlotucha/langchain-agent-template): Support agent with RAG (pgvector), human-in-the-loop refund approval and LangSmith evals that fail CI on a regression. NestJS API, SSE streaming, PII redaction. *LangGraph · LangSmith · NestJS · pgvector*
 - [order-agent-core](https://github.com/mariuszzlotucha/order-agent-core): LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback. *LangGraph · Claude · NestJS · AWS*
 - [StreakBoard](https://streakboard.app): Live habit tracker for friend groups with shared leaderboards. Supabase with row-level security; unit, e2e and mutation tests in CI. *Astro · React · Supabase · Playwright*
-- [landing-page-agent](https://github.com/mariuszzlotucha/landing-page-agent): Terminal agent that builds landing pages and edits the existing files on follow-up prompts instead of regenerating them. Uses an MCP server. *TypeScript · OpenRouter · MCP*
 - [dcms](https://github.com/mariuszzlotucha/dcms): Micro-SaaS for e-signed contracts. NestJS API and React app share Zod contracts, so API changes break the build, not production. *NestJS · React · PostgreSQL · Zod*
 
 **Stack**
