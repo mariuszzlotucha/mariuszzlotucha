@@ -9,7 +9,7 @@
 
 <img src="./assets/highlights.svg" alt="Highlights: 10+ years shipping production web apps; &lt; 20 min offer pricing, down from several hours; Best project 10xDevs 4.0 award, November 2026" width="100%">
 
-<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 301 PRs merged, 1516 contributions in the last year, 45 active days, longest streak 10 days" width="100%">
+<img src="./assets/activity.svg" alt="GitHub activity: 24 public repos, 303 PRs merged, 1529 contributions in the last year, 45 active days, longest streak 10 days" width="100%">
 
 <a href="https://github.com/mariuszzlotucha/langchain-agent-template"><img src="./assets/project-langchain-agent-template.svg" alt="langchain-agent-template: Support agent with RAG (pgvector), human-in-the-loop refund approval and LangSmith evals that fail CI on a regression. NestJS API, SSE streaming, PII redaction. (LangGraph · LangSmith · NestJS · pgvector)" width="49%"></a> <a href="https://github.com/mariuszzlotucha/order-agent-core"><img src="./assets/project-order-agent-core.svg" alt="order-agent-core: LangGraph agent in a NestJS service answering WhatsApp order-status questions. Read-only tools, ownership checked in code, prompts versioned with rollback. (LangGraph · Claude · NestJS · AWS)" width="49%"></a>
 
